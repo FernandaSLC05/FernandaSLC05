@@ -1,16 +1,16 @@
-## Hi there 👋
+# Olá, eu sou a Fernanda Corsi! 👋
 
-<!--
-**FernandaSLC05/FernandaSLC05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou estudante do 6º semestre de Ciência da Computação na UNIP, apaixonada por tecnologia e desenvolvimento de software. Tenho foco na criação de aplicações completas (Full-Stack) e me interesso por integrações inteligentes e arquitetura de sistemas. Atualmente, estou em busca de oportunidades de estágio para aplicar meus conhecimentos na prática e continuar evoluindo como desenvolvedora.
 
-Here are some ideas to get you started:
+## 🚀 Tecnologias e Ferramentas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*   **Back-end:** Java, Spring Boot (JPA, JDBC), Python, Django
+*   **Front-end:** React, JavaScript, HTML, CSS
+*   **Banco de Dados:** MySQL
+*   **DevOps & Ferramentas:** Git, GitHub, Docker
+*   **Integrações:** Consumo e desenvolvimento de APIs REST e Integração com APIs de terceiros
+*   **Idiomas:** Português (Nativo), Inglês (Básico)
+
+## 📫 Como me encontrar
+*   **LinkedIn:** [www.linkedin.com/in/fernandacorsi]
+*   **E-mail:** [fernandasantaluciac@gmail.com]
